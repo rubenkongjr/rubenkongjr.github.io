@@ -1,0 +1,79 @@
+/*
+ * Fichier : style.css
+ * Description : Styles de base pour une page web simple et lisible.
+ */
+
+/* --- 1. Réinitialisation et Base --- */
+
+/* Applique la boîte de modèle 'border-box' pour faciliter le dimensionnement */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Styles de base pour le corps (Body) */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Arrière-plan très clair */
+    color: #333; /* Texte sombre pour la lisibilité */
+    padding: 20px;
+}
+
+/* --- 2. Mise en page de base --- */
+
+.container {
+    max-width: 1100px; /* Largeur maximale pour le contenu */
+    margin: 0 auto; /* Centre le conteneur horizontalement */
+    background-color: #fff; /* Arrière-plan blanc pour le contenu principal */
+    padding: 30px;
+    border-radius: 8px; /* Coins arrondis */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+/* --- 3. Typographie --- */
+
+h1, h2, h3 {
+    color: #007bff; /* Couleur d'accentuation (bleu) */
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2.5em;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* --- 4. Liens --- */
+
+a {
+    color: #007bff;
+    text-decoration: none; /* Supprime le soulignement par défaut */
+}
+
+a:hover {
+    text-decoration: underline; /* Souligne au survol */
+}
+
+/* --- 5. Bouton simple --- */
+
+.btn {
+    display: inline-block;
+    background-color: #28a745; /* Couleur verte pour l'action principale */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #218838; /* Vert plus foncé au survol */
+}
